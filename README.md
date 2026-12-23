@@ -2,6 +2,8 @@
 
 A console Snake game written in x86 assembly (MASM, Irvine32 library) for the Windows console.
 
+![Snake Game Gameplay](screenshots/gameplay.png)
+
 ## Gameplay
 
 Guide the snake around a 40×20 playfield, collect food, and avoid collisions. Eating food grows the snake and increases the score. The game is won after eating 20 food items.
